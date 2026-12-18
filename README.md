@@ -59,6 +59,8 @@ TaskFlow/
 │   └── package.json
 ├── .gitignore
 └── README.md
+├── screenshots/
+│   └── dashboard.png
 ```
 
 ## Installation and Setup

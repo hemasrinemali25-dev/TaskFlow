@@ -57,18 +57,19 @@ TaskFlow/
 │   │   ├── App.css
 │   │   └── main.jsx
 │   └── package.json
-├── .gitignore
-└── README.md
 ├── screenshots/
 │   └── dashboard.png
-```
+├── .gitignore
+└── README.md
+
 
 ## Installation and Setup
 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/hemasrinemali25-dev/TaskFlow.gitcd TaskFlow
+git clone https://github.com/hemasrinemali25-dev/TaskFlow.git
+cd TaskFlow
 ```
 
 ### 2. Backend setup

@@ -66,8 +66,7 @@ TaskFlow/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd TaskFlow
+git clone https://github.com/hemasrinemali25-dev/TaskFlow.gitcd TaskFlow
 ```
 
 ### 2. Backend setup
@@ -162,9 +161,6 @@ The backend APIs were tested using Postman.
 - **Outcome:** Verified the main application workflows and confirmed that the backend and frontend handle the tested scenarios correctly.
 - **Responsive testing:** Tested the dashboard, task cards, and Add Task form using Chrome DevTools mobile responsive mode at 400px width.
 - **Outcome:** Confirmed that the main application workflows, validation, error handling, and mobile layout worked correctly in the tested scenarios.
-## Screenshots
-
-Screenshots of the application and its functionality will be added here.
 
 ## Future Enhancements
 

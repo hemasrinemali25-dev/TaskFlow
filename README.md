@@ -161,6 +161,13 @@ The backend APIs were tested using Postman.
 - **Outcome:** Verified the main application workflows and confirmed that the backend and frontend handle the tested scenarios correctly.
 - **Responsive testing:** Tested the dashboard, task cards, and Add Task form using Chrome DevTools mobile responsive mode at 400px width.
 - **Outcome:** Confirmed that the main application workflows, validation, error handling, and mobile layout worked correctly in the tested scenarios.
+ ### Known Limitations
+
+- User authentication and authorization are not currently implemented.
+- Tasks are stored in a shared collection rather than being associated with individual users.
+- The application currently uses a local backend URL and requires the backend and MongoDB connection to be configured before running.
+- Automated test suites have not been implemented; functionality was verified through manual Postman and browser testing.
+- The application has not been deployed to a public hosting platform.
 
 ## Future Enhancements
 

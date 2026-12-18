@@ -184,4 +184,25 @@ Four Code0 activities were performed during development and code review.
 - **Code0 assistance:** Generated manual test cases covering positive scenarios, negative scenarios, validation, search, filtering, and error handling.
 - **Additional findings:** Identified edge cases involving whitespace-only titles, invalid dates, malformed task IDs, database failures, and duplicate submissions.
 - **Independent verification:** Compared the suggested expected results with the existing Mongoose schema, Express routes, and React frontend behavior.
-- **Manual testing performed:** Tested task creation, retrieval, invalid IDs, missing titles, invalid status and priority values, task updates, deletion, search, status filtering, due-date persistence
+- **Manual testing performed:** Tested task creation, retrieval, invalid IDs, missing titles, invalid status and priority values, task updates, deletion, search, status filtering, due-date persistence, and backend error handling and recovery.
+- **Responsive testing:** Tested the dashboard, task cards, and Add Task form using Chrome DevTools at 400px width.
+- **Outcome:** Prepared a structured testing checklist and verified the main application workflows in the tested scenarios. No code was modified by Code0.
+
+## Known Limitations
+
+- User authentication and authorization are not currently implemented.
+- Tasks are stored in a shared collection rather than being associated with individual users.
+- The application currently uses a local backend URL and requires the backend and MongoDB connection to be configured before running.
+- Automated test suites have not been implemented; functionality was verified through manual Postman and browser testing.
+- The application has not been deployed to a public hosting platform.
+
+## Future Enhancements
+
+- User authentication and authorization.
+- Task deadlines and reminders.
+- Task sorting.
+- Improved dashboard analytics.
+
+## Author
+
+Developed as a MERN Stack Software Developer Internship Assessment Project.

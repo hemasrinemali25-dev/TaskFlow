@@ -130,8 +130,38 @@ The backend APIs were tested using Postman.
 
 ## Code0 Usage
 
-The Code0 VS Code extension is used during development to assist with selected coding and debugging activities. Specific activities, independent verification, and outcomes will be documented based on actual usage.
+### Activity 1: Mongoose Schema Review
 
+- **File reviewed:** `backend/models/Task.js`
+- **Code0 assistance:** Reviewed the Task schema fields, validation rules, default values, and timestamps.
+- **Additional findings:** Identified possible improvements involving due-date validation, task ownership, update validation, database indexing, and test coverage.
+- **Independent verification:** Cross-checked the suggestions against `taskRoutes.js`, `App.jsx`, and `server.js`.
+- **Outcome:** Understood the existing schema and identified potential improvements without making unnecessary code changes.
+### Activity 2: API Routes and Security Review
+
+- **File reviewed:** `backend/routes/taskRoutes.js`
+- **Code0 assistance:** Reviewed all five CRUD endpoints, ObjectId validation, request validation, and error handling.
+- **Additional findings:** Identified potential improvements involving request-body allowlists, error responses, authentication, authorization, pagination, CORS restrictions, and rate limiting.
+- **Independent verification:** Cross-checked the route implementation against the Task model and Express server configuration.
+- **Outcome:** Confirmed that all five CRUD operations are implemented and identified security and reliability improvements. No code was modified.
+### Activity 3: React Frontend Code Review
+
+- **File reviewed:** `frontend/src/App.jsx`
+- **Code0 assistance:** Reviewed React state management, useEffect, Axios requests, CRUD operations, search, filtering, and dashboard statistics.
+- **Additional findings:** Identified potential improvements involving duplicate submissions, API configuration, error handling, form validation, and concurrent requests.
+- **Independent verification:** Cross-checked the component behavior against the backend API routes and React StrictMode configuration.
+- **Outcome:** Understood the frontend data flow and identified usability and reliability improvements. No code was modified.
+### Activity 4: Test Case and Edge Case Analysis
+
+- **Scope reviewed:** Backend CRUD APIs and React frontend.
+- **Code0 assistance:** Generated manual test cases covering positive scenarios, negative scenarios, validation, search, filtering, and error handling.
+- **Additional findings:** Identified edge cases involving whitespace-only titles, invalid dates, malformed task IDs, database failures, and duplicate submissions.
+- **Independent verification:** Compared the suggested expected results with the existing Mongoose schema, Express routes, and React frontend behavior.
+- **Outcome:** Prepared a structured manual testing checklist for Postman and browser-based testing. No code was modified.
+- **Manual testing performed:** Successfully tested task creation, retrieval, invalid IDs, missing titles, invalid status and priority values, task updates, task deletion, search, status filtering, due-date persistence, backend error handling, and recovery.
+- **Outcome:** Verified the main application workflows and confirmed that the backend and frontend handle the tested scenarios correctly.
+- **Responsive testing:** Tested the dashboard, task cards, and Add Task form using Chrome DevTools mobile responsive mode at 400px width.
+- **Outcome:** Confirmed that the main application workflows, validation, error handling, and mobile layout worked correctly in the tested scenarios.
 ## Screenshots
 
 Screenshots of the application and its functionality will be added here.
